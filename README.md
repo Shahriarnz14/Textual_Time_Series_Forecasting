@@ -140,7 +140,7 @@ If you use this work in your research, please cite:
 
 ```bibtex
 @article{noroozizadeh2025forecasting,
-  title={Forecasting from clinical textual time series: Adaptations of the encoder and decoder language model families},
+  title={Forecasting from clinical textual time series: Structuring Narratives for Temporal AI in Healthcare},
   author={Noroozizadeh, Shahriar and Kumar, Sayantan and Weiss, Jeremy C},
   journal={arXiv preprint arXiv:2504.10340},
   year={2025}
